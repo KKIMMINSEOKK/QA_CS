@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# experiment outputs and downloaded raw data
+results/
+data/raw/
+
+# local-only files (papers, meeting notes)
+/*.pdf
+/*.html

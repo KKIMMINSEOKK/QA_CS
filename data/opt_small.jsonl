@@ -1,0 +1,505 @@
+{"graph": "karate", "query": 0, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 1, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 2, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 3, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 4, "opt": 8.0, "community": [0, 1, 2, 3, 4, 7, 13]}
+{"graph": "karate", "query": 5, "opt": 8.0, "community": [0, 1, 2, 3, 5, 7, 13]}
+{"graph": "karate", "query": 6, "opt": 8.0, "community": [0, 1, 2, 3, 6, 7, 13]}
+{"graph": "karate", "query": 7, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 8, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 9, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 9, 13, 30, 32, 33]}
+{"graph": "karate", "query": 10, "opt": 8.0, "community": [0, 1, 2, 3, 7, 10, 13]}
+{"graph": "karate", "query": 11, "opt": 8.0, "community": [0, 1, 2, 3, 7, 11, 13]}
+{"graph": "karate", "query": 12, "opt": 9.0, "community": [0, 1, 2, 3, 7, 12, 13]}
+{"graph": "karate", "query": 13, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 14, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 14, 30, 32, 33]}
+{"graph": "karate", "query": 15, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 15, 30, 32, 33]}
+{"graph": "karate", "query": 16, "opt": 7.0, "community": [0, 1, 2, 3, 5, 6, 7, 13, 16]}
+{"graph": "karate", "query": 17, "opt": 9.0, "community": [0, 1, 2, 3, 7, 13, 17]}
+{"graph": "karate", "query": 18, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 18, 30, 32, 33]}
+{"graph": "karate", "query": 19, "opt": 9.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 19, 30, 32, 33]}
+{"graph": "karate", "query": 20, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 20, 30, 32, 33]}
+{"graph": "karate", "query": 21, "opt": 9.0, "community": [0, 1, 2, 3, 7, 13, 21]}
+{"graph": "karate", "query": 22, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 22, 30, 32, 33]}
+{"graph": "karate", "query": 23, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 23, 30, 32, 33]}
+{"graph": "karate", "query": 24, "opt": 7.0, "community": [0, 1, 2, 3, 7, 8, 13, 24, 30, 31, 32, 33]}
+{"graph": "karate", "query": 25, "opt": 7.0, "community": [0, 1, 2, 3, 7, 8, 13, 25, 30, 31, 32, 33]}
+{"graph": "karate", "query": 26, "opt": 7.666666666666667, "community": [0, 1, 2, 3, 7, 8, 13, 26, 30, 32, 33]}
+{"graph": "karate", "query": 27, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 27, 30, 32, 33]}
+{"graph": "karate", "query": 28, "opt": 9.0, "community": [0, 1, 2, 3, 7, 8, 13, 28, 30, 31, 32, 33]}
+{"graph": "karate", "query": 29, "opt": 8.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 29, 30, 32, 33]}
+{"graph": "karate", "query": 30, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 31, "opt": 9.666666666666666, "community": [0, 1, 2, 3, 7, 8, 13, 30, 31, 32, 33]}
+{"graph": "karate", "query": 32, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "karate", "query": 33, "opt": 10.0, "community": [0, 1, 2, 3, 7, 8, 13, 30, 32, 33]}
+{"graph": "dolphins", "query": 0, "opt": 9.0, "community": [0, 14, 40, 37, 33, 16, 38, 43, 50, 52]}
+{"graph": "dolphins", "query": 10, "opt": 8.666666666666666, "community": [10, 15, 51, 45, 29, 24, 18, 21]}
+{"graph": "dolphins", "query": 14, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 15, "opt": 10.0, "community": [15, 51, 45, 29, 24, 18, 21]}
+{"graph": "dolphins", "query": 40, "opt": 10.0, "community": [14, 40, 37, 33, 16, 38, 43, 50, 52]}
+{"graph": "dolphins", "query": 42, "opt": 8.0, "community": [14, 40, 42, 37, 33, 16, 38, 43, 50]}
+{"graph": "dolphins", "query": 47, "opt": 8.0, "community": [14, 47, 20, 37, 33, 16, 38, 43, 50]}
+{"graph": "dolphins", "query": 1, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 17, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 19, "opt": 10.0, "community": [1, 17, 19, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 26, "opt": 9.0, "community": [1, 17, 26, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 27, "opt": 10.0, "community": [1, 17, 27, 41, 54, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 28, "opt": 9.0, "community": [1, 17, 28, 41, 54, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 36, "opt": 10.0, "community": [14, 40, 36, 20, 37, 33, 16, 38, 43, 50]}
+{"graph": "dolphins", "query": 41, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 54, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 2, "opt": 7.666666666666667, "community": [14, 2, 44, 20, 37, 33, 16, 34, 38, 43, 50]}
+{"graph": "dolphins", "query": 44, "opt": 10.0, "community": [14, 44, 20, 37, 33, 16, 34, 38, 43, 50]}
+{"graph": "dolphins", "query": 61, "opt": 8.0, "community": [14, 40, 61, 37, 33, 16, 38, 43, 50]}
+{"graph": "dolphins", "query": 3, "opt": 8.0, "community": [14, 40, 3, 37, 33, 16, 38, 43, 50, 52]}
+{"graph": "dolphins", "query": 8, "opt": 9.0, "community": [14, 8, 51, 20, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 59, "opt": 9.666666666666666, "community": [15, 59, 51, 45, 29, 24, 18, 21]}
+{"graph": "dolphins", "query": 4, "opt": 8.666666666666666, "community": [15, 4, 51, 45, 29, 24, 18, 21]}
+{"graph": "dolphins", "query": 51, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 5, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 9, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 13, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 56, "opt": 10.0, "community": [1, 17, 41, 54, 5, 9, 13, 56, 57, 6]}
+{"graph": "dolphins", "query": 57, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 6, "opt": 11.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6]}
+{"graph": "dolphins", "query": 7, "opt": 9.0, "community": [1, 17, 19, 41, 54, 9, 13, 57, 6, 7]}
+{"graph": "dolphins", "query": 30, "opt": 8.0, "community": [1, 17, 19, 41, 54, 9, 13, 57, 6, 30]}
+{"graph": "dolphins", "query": 20, "opt": 10.666666666666666, "community": [14, 51, 20, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 37, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 45, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 32, "opt": 10.0, "community": [17, 41, 54, 5, 9, 13, 57, 6, 32]}
+{"graph": "dolphins", "query": 29, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 11, "opt": 8.666666666666666, "community": [15, 51, 45, 29, 11, 24, 18, 21]}
+{"graph": "dolphins", "query": 12, "opt": 8.0, "community": [14, 51, 37, 45, 29, 12, 33, 16, 24, 50, 18, 21]}
+{"graph": "dolphins", "query": 33, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 16, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 24, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 34, "opt": 10.0, "community": [14, 51, 37, 45, 29, 33, 24, 34, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 38, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 43, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 50, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 52, "opt": 10.0, "community": [14, 40, 20, 37, 33, 16, 38, 43, 50, 52]}
+{"graph": "dolphins", "query": 18, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 55, "opt": 9.666666666666666, "community": [15, 51, 45, 29, 24, 18, 55, 21]}
+{"graph": "dolphins", "query": 22, "opt": 9.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6, 22]}
+{"graph": "dolphins", "query": 25, "opt": 9.0, "community": [1, 17, 27, 41, 54, 9, 13, 57, 6, 25]}
+{"graph": "dolphins", "query": 31, "opt": 9.0, "community": [17, 41, 54, 5, 9, 13, 57, 6, 31]}
+{"graph": "dolphins", "query": 21, "opt": 11.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 38, 43, 50, 18, 21]}
+{"graph": "dolphins", "query": 23, "opt": 9.666666666666666, "community": [15, 51, 45, 29, 24, 18, 21, 23]}
+{"graph": "dolphins", "query": 35, "opt": 8.666666666666666, "community": [15, 51, 45, 29, 24, 18, 21, 35]}
+{"graph": "dolphins", "query": 60, "opt": 8.0, "community": [17, 41, 54, 9, 13, 57, 6, 32, 60]}
+{"graph": "dolphins", "query": 49, "opt": 8.0, "community": [14, 20, 37, 33, 16, 34, 38, 43, 50, 49]}
+{"graph": "dolphins", "query": 39, "opt": 9.0, "community": [1, 17, 41, 54, 5, 9, 13, 57, 6, 39]}
+{"graph": "dolphins", "query": 58, "opt": 8.0, "community": [14, 40, 37, 33, 16, 38, 43, 52, 58]}
+{"graph": "dolphins", "query": 46, "opt": 8.0, "community": [14, 51, 37, 45, 29, 33, 16, 24, 43, 50, 18, 21, 46]}
+{"graph": "dolphins", "query": 53, "opt": 8.0, "community": [14, 20, 37, 33, 16, 38, 43, 50, 53]}
+{"graph": "dolphins", "query": 48, "opt": 9.0, "community": [1, 17, 41, 54, 9, 13, 57, 6, 48]}
+{"graph": "les_miserables", "query": "Napoleon", "opt": 35.0, "community": ["Napoleon", "Myriel", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Myriel", "opt": 39.0, "community": ["Myriel", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MlleBaptistine", "opt": 39.0, "community": ["MlleBaptistine", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MmeMagloire", "opt": 39.0, "community": ["MmeMagloire", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "CountessDeLo", "opt": 35.0, "community": ["Myriel", "CountessDeLo", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Geborand", "opt": 35.0, "community": ["Myriel", "Geborand", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Champtercier", "opt": 35.0, "community": ["Myriel", "Champtercier", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Cravatte", "opt": 35.0, "community": ["Myriel", "Cravatte", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Count", "opt": 35.0, "community": ["Myriel", "Count", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "OldMan", "opt": 35.0, "community": ["Myriel", "OldMan", "Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Valjean", "opt": 42.666666666666664, "community": ["Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Labarre", "opt": 39.0, "community": ["Valjean", "Labarre", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Marguerite", "opt": 39.0, "community": ["Valjean", "Marguerite", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MmeDeR", "opt": 39.0, "community": ["Valjean", "MmeDeR", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Isabeau", "opt": 39.0, "community": ["Valjean", "Isabeau", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Gervais", "opt": 39.0, "community": ["Valjean", "Gervais", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Listolier", "opt": 36.0, "community": ["Listolier", "Tholomyes", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Tholomyes", "opt": 39.666666666666664, "community": ["Tholomyes", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Fameuil", "opt": 36.0, "community": ["Tholomyes", "Fameuil", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Blacheville", "opt": 36.0, "community": ["Tholomyes", "Blacheville", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Favourite", "opt": 36.0, "community": ["Tholomyes", "Favourite", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Dahlia", "opt": 36.0, "community": ["Tholomyes", "Dahlia", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Zephine", "opt": 36.0, "community": ["Tholomyes", "Zephine", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Fantine", "opt": 39.0, "community": ["Valjean", "Fantine", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MmeThenardier", "opt": 40.0, "community": ["Valjean", "MmeThenardier", "Thenardier", "Javert", "Eponine", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Gueulemer", "Babet", "Claquesous", "Montparnasse", "Brujon"]}
+{"graph": "les_miserables", "query": "Thenardier", "opt": 41.0, "community": ["Valjean", "Thenardier", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Cosette", "opt": 40.0, "community": ["Valjean", "Cosette", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Javert", "opt": 41.0, "community": ["Valjean", "Javert", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Fauchelevent", "opt": 39.0, "community": ["Valjean", "Fauchelevent", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Bamatabois", "opt": 39.0, "community": ["Valjean", "Bamatabois", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Perpetue", "opt": 35.0, "community": ["Valjean", "Fantine", "Perpetue", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Simplice", "opt": 39.0, "community": ["Valjean", "Simplice", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Scaufflaire", "opt": 39.0, "community": ["Valjean", "Scaufflaire", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Woman1", "opt": 39.0, "community": ["Valjean", "Woman1", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Judge", "opt": 39.0, "community": ["Valjean", "Judge", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Champmathieu", "opt": 39.0, "community": ["Valjean", "Champmathieu", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Brevet", "opt": 39.0, "community": ["Valjean", "Brevet", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Chenildieu", "opt": 39.0, "community": ["Valjean", "Chenildieu", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Cochepaille", "opt": 39.0, "community": ["Valjean", "Cochepaille", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Pontmercy", "opt": 39.666666666666664, "community": ["Pontmercy", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Boulatruelle", "opt": 37.0, "community": ["Valjean", "Thenardier", "Boulatruelle", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Eponine", "opt": 41.666666666666664, "community": ["Eponine", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Anzelma", "opt": 38.0, "community": ["Eponine", "Anzelma", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Woman2", "opt": 39.0, "community": ["Valjean", "Woman2", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MotherInnocent", "opt": 39.0, "community": ["Valjean", "MotherInnocent", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Gribier", "opt": 35.0, "community": ["Valjean", "Fauchelevent", "Gribier", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MmeBurgon", "opt": 39.666666666666664, "community": ["MmeBurgon", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Jondrette", "opt": 36.0, "community": ["MmeBurgon", "Jondrette", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Gavroche", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Gillenormand", "opt": 40.0, "community": ["Valjean", "Gavroche", "Gillenormand", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Magnon", "opt": 36.0, "community": ["Valjean", "Gavroche", "Gillenormand", "Magnon", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MlleGillenormand", "opt": 40.0, "community": ["Valjean", "Gavroche", "MlleGillenormand", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MmePontmercy", "opt": 36.0, "community": ["Valjean", "Gavroche", "MlleGillenormand", "MmePontmercy", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MlleVaubois", "opt": 36.0, "community": ["Gavroche", "MlleGillenormand", "MlleVaubois", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "LtGillenormand", "opt": 39.666666666666664, "community": ["Gavroche", "LtGillenormand", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Marius", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "BaronessT", "opt": 39.666666666666664, "community": ["Gavroche", "Marius", "BaronessT", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Mabeuf", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Enjolras", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Combeferre", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Prouvaire", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Feuilly", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Courfeyrac", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Bahorel", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Bossuet", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Joly", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Grantaire", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "MotherPlutarch", "opt": 39.666666666666664, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MotherPlutarch", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Gueulemer", "opt": 40.0, "community": ["Valjean", "MmeThenardier", "Thenardier", "Javert", "Eponine", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Gueulemer", "Babet", "Claquesous", "Montparnasse", "Brujon"]}
+{"graph": "les_miserables", "query": "Babet", "opt": 40.0, "community": ["Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Babet", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Claquesous", "opt": 40.0, "community": ["Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Claquesous", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Montparnasse", "opt": 40.0, "community": ["Valjean", "MmeThenardier", "Thenardier", "Javert", "Eponine", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Gueulemer", "Babet", "Claquesous", "Montparnasse", "Brujon"]}
+{"graph": "les_miserables", "query": "Toussaint", "opt": 39.0, "community": ["Valjean", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Toussaint", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Child1", "opt": 39.666666666666664, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Child1", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Child2", "opt": 39.666666666666664, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Child2", "MmeHucheloup"]}
+{"graph": "les_miserables", "query": "Brujon", "opt": 40.0, "community": ["Valjean", "MmeThenardier", "Thenardier", "Javert", "Eponine", "Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "Gueulemer", "Babet", "Claquesous", "Montparnasse", "Brujon"]}
+{"graph": "les_miserables", "query": "MmeHucheloup", "opt": 43.0, "community": ["Gavroche", "Marius", "Mabeuf", "Enjolras", "Combeferre", "Prouvaire", "Feuilly", "Courfeyrac", "Bahorel", "Bossuet", "Joly", "Grantaire", "MmeHucheloup"]}
+{"graph": "polbooks", "query": 0, "opt": 25.0, "community": [0, 3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 1, "opt": 25.0, "community": [1, 3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 2, "opt": 25.0, "community": [2, 7, 30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 100]}
+{"graph": "polbooks", "query": 3, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 4, "opt": 30.0, "community": [4, 30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 5, "opt": 25.0, "community": [5, 7, 30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 100]}
+{"graph": "polbooks", "query": 6, "opt": 25.0, "community": [6, 7, 30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 7, "opt": 30.0, "community": [7, 30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 8, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 9, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 10, "opt": 28.0, "community": [3, 8, 9, 10, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 11, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 12, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 13, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 14, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 15, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 15, 20, 24, 26, 27, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 16, "opt": 25.0, "community": [3, 8, 9, 11, 12, 13, 14, 16, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 17, "opt": 29.0, "community": [3, 8, 9, 11, 12, 13, 14, 17, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 18, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 18, 20, 24, 26, 27, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 19, "opt": 28.0, "community": [19, 30, 31, 71, 77, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 100]}
+{"graph": "polbooks", "query": 20, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 21, "opt": 28.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 21, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 22, "opt": 28.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 22, 24, 26, 27, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 23, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 24, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 25, "opt": 27.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 25, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 26, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 27, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 28, "opt": 30.0, "community": [28, 30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 29, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 29, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 30, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 31, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 58, "opt": 29.0, "community": [30, 31, 58, 71, 77, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 100]}
+{"graph": "polbooks", "query": 71, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 85, "opt": 30.0, "community": [30, 31, 71, 85, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 32, "opt": 28.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 32, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 33, "opt": 28.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 33, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 35, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 35, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 37, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 37, 40, 41, 45, 47]}
+{"graph": "polbooks", "query": 40, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 41, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 42, "opt": 28.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 42, 45, 47, 54]}
+{"graph": "polbooks", "query": 43, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 43, 45, 47, 54]}
+{"graph": "polbooks", "query": 44, "opt": 28.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 44, 45, 47, 54]}
+{"graph": "polbooks", "query": 45, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 46, "opt": 27.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 46, 47]}
+{"graph": "polbooks", "query": 47, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 48, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47, 48]}
+{"graph": "polbooks", "query": 49, "opt": 31.0, "community": [30, 31, 71, 49, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 50, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47, 50]}
+{"graph": "polbooks", "query": 51, "opt": 25.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47, 51]}
+{"graph": "polbooks", "query": 52, "opt": 25.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 52, 54]}
+{"graph": "polbooks", "query": 38, "opt": 25.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 38, 54]}
+{"graph": "polbooks", "query": 39, "opt": 26.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47, 39]}
+{"graph": "polbooks", "query": 55, "opt": 25.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47, 55]}
+{"graph": "polbooks", "query": 56, "opt": 25.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 56, 54]}
+{"graph": "polbooks", "query": 36, "opt": 27.0, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 36, 54]}
+{"graph": "polbooks", "query": 54, "opt": 29.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 23, 24, 26, 27, 40, 41, 45, 47, 54]}
+{"graph": "polbooks", "query": 57, "opt": 26.0, "community": [30, 31, 71, 49, 57, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 77, "opt": 33.0, "community": [30, 31, 71, 77, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 53, "opt": 29.0, "community": [30, 31, 71, 53, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 66, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 72, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 67, "opt": 30.0, "community": [30, 31, 71, 66, 72, 67, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 70, "opt": 33.0, "community": [30, 31, 71, 66, 72, 70, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 73, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 74, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 75, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 76, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 79, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 80, "opt": 32.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 80, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 82, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 83, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 84, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 86, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 93, "opt": 33.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 93, 99, 91, 100]}
+{"graph": "polbooks", "query": 99, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 78, "opt": 33.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 78, 91, 100]}
+{"graph": "polbooks", "query": 91, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 34, "opt": 22.666666666666668, "community": [3, 8, 9, 11, 12, 13, 14, 20, 24, 26, 27, 40, 41, 45, 47, 36, 34]}
+{"graph": "polbooks", "query": 102, "opt": 28.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 93, 99, 102, 100]}
+{"graph": "polbooks", "query": 64, "opt": 29.0, "community": [30, 31, 71, 66, 72, 70, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 64, 100]}
+{"graph": "polbooks", "query": 65, "opt": 25.0, "community": [30, 31, 71, 66, 72, 67, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 65, 100]}
+{"graph": "polbooks", "query": 69, "opt": 24.0, "community": [30, 71, 66, 72, 70, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 64, 69, 100]}
+{"graph": "polbooks", "query": 68, "opt": 29.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 68, 100]}
+{"graph": "polbooks", "query": 59, "opt": 29.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 59, 100]}
+{"graph": "polbooks", "query": 60, "opt": 31.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 60, 100]}
+{"graph": "polbooks", "query": 61, "opt": 29.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 61, 100]}
+{"graph": "polbooks", "query": 62, "opt": 31.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 62, 100]}
+{"graph": "polbooks", "query": 63, "opt": 29.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 63, 100]}
+{"graph": "polbooks", "query": 95, "opt": 29.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 95, 100]}
+{"graph": "polbooks", "query": 101, "opt": 31.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 101, 100]}
+{"graph": "polbooks", "query": 100, "opt": 33.666666666666664, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100]}
+{"graph": "polbooks", "query": 88, "opt": 32.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 88]}
+{"graph": "polbooks", "query": 89, "opt": 33.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 89]}
+{"graph": "polbooks", "query": 90, "opt": 32.0, "community": [30, 31, 71, 66, 72, 70, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 90]}
+{"graph": "polbooks", "query": 96, "opt": 32.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 96]}
+{"graph": "polbooks", "query": 97, "opt": 32.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 97]}
+{"graph": "polbooks", "query": 103, "opt": 25.0, "community": [30, 31, 71, 66, 72, 67, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 100, 103]}
+{"graph": "polbooks", "query": 104, "opt": 25.0, "community": [30, 31, 71, 66, 72, 67, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 104]}
+{"graph": "polbooks", "query": 81, "opt": 31.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 81]}
+{"graph": "polbooks", "query": 87, "opt": 32.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 87]}
+{"graph": "polbooks", "query": 92, "opt": 31.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 92]}
+{"graph": "polbooks", "query": 94, "opt": 30.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 93, 99, 91, 100, 94]}
+{"graph": "polbooks", "query": 98, "opt": 32.0, "community": [30, 31, 71, 66, 72, 73, 74, 75, 76, 79, 82, 83, 84, 86, 99, 91, 100, 98]}
+{"graph": "adjnoun", "query": 0, "opt": 16.666666666666668, "community": [0, 1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 1, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 2, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 12, 44]}
+{"graph": "adjnoun", "query": 3, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 9, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 14, "opt": 18.0, "community": [1, 2, 3, 9, 14, 17, 18, 51, 21, 25, 26, 50, 104, 43, 12, 59]}
+{"graph": "adjnoun", "query": 17, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 44]}
+{"graph": "adjnoun", "query": 18, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 44]}
+{"graph": "adjnoun", "query": 19, "opt": 18.0, "community": [1, 2, 3, 9, 17, 18, 19, 51, 21, 24, 25, 26, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 28, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 44]}
+{"graph": "adjnoun", "query": 41, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 45, "opt": 17.0, "community": [1, 2, 17, 18, 28, 45, 51, 102, 21, 34, 50, 54, 44]}
+{"graph": "adjnoun", "query": 46, "opt": 16.666666666666668, "community": [1, 2, 3, 9, 17, 18, 41, 46, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 51, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 91, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 91, 102, 21, 34, 50, 54, 66, 43, 12, 44]}
+{"graph": "adjnoun", "query": 102, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 12, 44]}
+{"graph": "adjnoun", "query": 11, "opt": 15.666666666666666, "community": [2, 17, 18, 51, 11, 21, 26, 31, 34, 50, 54, 104, 43, 12]}
+{"graph": "adjnoun", "query": 21, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 12, 44]}
+{"graph": "adjnoun", "query": 22, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 22, 31, 34, 50, 54, 66, 43, 44]}
+{"graph": "adjnoun", "query": 23, "opt": 17.666666666666668, "community": [1, 2, 9, 17, 18, 19, 51, 21, 23, 24, 25, 26, 50, 104, 43, 12, 59]}
+{"graph": "adjnoun", "query": 24, "opt": 18.666666666666668, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 24, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 25, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 26, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 27, "opt": 18.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 27, 34, 50, 54, 66, 43, 12, 44]}
+{"graph": "adjnoun", "query": 31, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 34, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 44]}
+{"graph": "adjnoun", "query": 36, "opt": 18.0, "community": [1, 2, 3, 9, 14, 17, 41, 51, 24, 25, 26, 31, 36, 104, 43, 59]}
+{"graph": "adjnoun", "query": 42, "opt": 17.666666666666668, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 42, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 50, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 44]}
+{"graph": "adjnoun", "query": 54, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 44]}
+{"graph": "adjnoun", "query": 66, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 12, 44]}
+{"graph": "adjnoun", "query": 73, "opt": 15.666666666666666, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 73, 44, 53]}
+{"graph": "adjnoun", "query": 83, "opt": 17.0, "community": [1, 2, 17, 18, 51, 102, 21, 34, 50, 54, 66, 83, 43, 12, 44]}
+{"graph": "adjnoun", "query": 93, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 93, 44]}
+{"graph": "adjnoun", "query": 97, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 97, 44]}
+{"graph": "adjnoun", "query": 98, "opt": 17.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 98, 43, 44]}
+{"graph": "adjnoun", "query": 104, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 105, "opt": 16.0, "community": [2, 9, 14, 17, 51, 23, 24, 25, 26, 31, 36, 104, 105, 43, 59]}
+{"graph": "adjnoun", "query": 111, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 111, 44]}
+{"graph": "adjnoun", "query": 10, "opt": 16.666666666666668, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 10, 43, 12]}
+{"graph": "adjnoun", "query": 43, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 85, "opt": 15.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 85, 12]}
+{"graph": "adjnoun", "query": 4, "opt": 13.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 4, 89, 44, 53]}
+{"graph": "adjnoun", "query": 5, "opt": 16.0, "community": [2, 17, 18, 51, 102, 21, 27, 34, 50, 54, 66, 43, 5, 12, 44]}
+{"graph": "adjnoun", "query": 89, "opt": 16.666666666666668, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 89, 44, 53]}
+{"graph": "adjnoun", "query": 6, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 6, 32, 44]}
+{"graph": "adjnoun", "query": 32, "opt": 18.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 43, 32, 70, 44]}
+{"graph": "adjnoun", "query": 39, "opt": 15.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 39, 12]}
+{"graph": "adjnoun", "query": 7, "opt": 17.0, "community": [2, 17, 41, 51, 21, 25, 26, 31, 50, 104, 43, 7, 15, 38, 48]}
+{"graph": "adjnoun", "query": 52, "opt": 16.0, "community": [1, 2, 17, 18, 51, 102, 21, 27, 34, 50, 54, 66, 43, 52, 12]}
+{"graph": "adjnoun", "query": 55, "opt": 14.0, "community": [1, 2, 9, 14, 17, 41, 51, 24, 25, 26, 31, 36, 104, 43, 55, 59]}
+{"graph": "adjnoun", "query": 15, "opt": 17.0, "community": [2, 9, 17, 51, 21, 24, 25, 26, 50, 104, 43, 15, 12, 59, 88, 48]}
+{"graph": "adjnoun", "query": 37, "opt": 16.0, "community": [1, 2, 3, 9, 14, 17, 41, 51, 25, 26, 31, 104, 43, 37, 38, 59]}
+{"graph": "adjnoun", "query": 38, "opt": 17.666666666666668, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 38, 12]}
+{"graph": "adjnoun", "query": 70, "opt": 18.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 43, 32, 70, 44]}
+{"graph": "adjnoun", "query": 75, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 75, 44]}
+{"graph": "adjnoun", "query": 87, "opt": 16.0, "community": [1, 2, 9, 14, 17, 51, 24, 25, 26, 36, 50, 104, 43, 87, 12, 59]}
+{"graph": "adjnoun", "query": 106, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 106, 44]}
+{"graph": "adjnoun", "query": 8, "opt": 14.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 8, 12]}
+{"graph": "adjnoun", "query": 12, "opt": 19.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12]}
+{"graph": "adjnoun", "query": 40, "opt": 14.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 40]}
+{"graph": "adjnoun", "query": 59, "opt": 18.666666666666668, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 59]}
+{"graph": "adjnoun", "query": 60, "opt": 15.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 60]}
+{"graph": "adjnoun", "query": 61, "opt": 15.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 61]}
+{"graph": "adjnoun", "query": 62, "opt": 14.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 62]}
+{"graph": "adjnoun", "query": 63, "opt": 15.0, "community": [1, 2, 17, 18, 51, 102, 21, 27, 50, 54, 66, 43, 12, 63, 44]}
+{"graph": "adjnoun", "query": 69, "opt": 13.0, "community": [2, 9, 14, 17, 51, 23, 24, 25, 26, 31, 36, 104, 43, 59, 69]}
+{"graph": "adjnoun", "query": 88, "opt": 17.0, "community": [2, 9, 17, 18, 51, 21, 24, 25, 26, 50, 54, 104, 43, 12, 88, 48]}
+{"graph": "adjnoun", "query": 13, "opt": 17.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 66, 43, 12, 13, 44]}
+{"graph": "adjnoun", "query": 16, "opt": 14.0, "community": [1, 2, 3, 9, 14, 17, 41, 51, 25, 26, 31, 104, 43, 59, 16]}
+{"graph": "adjnoun", "query": 68, "opt": 17.0, "community": [1, 2, 9, 14, 17, 18, 51, 21, 24, 25, 26, 50, 54, 104, 43, 12, 59, 68]}
+{"graph": "adjnoun", "query": 71, "opt": 15.0, "community": [1, 2, 3, 9, 14, 17, 41, 51, 25, 26, 31, 104, 43, 59, 71]}
+{"graph": "adjnoun", "query": 48, "opt": 18.666666666666668, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 48]}
+{"graph": "adjnoun", "query": 76, "opt": 15.0, "community": [2, 3, 9, 17, 18, 51, 21, 24, 25, 26, 50, 104, 43, 12, 48, 76]}
+{"graph": "adjnoun", "query": 79, "opt": 16.0, "community": [2, 17, 18, 51, 21, 26, 27, 31, 34, 50, 54, 104, 43, 12, 79]}
+{"graph": "adjnoun", "query": 35, "opt": 17.666666666666668, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 35, 44]}
+{"graph": "adjnoun", "query": 44, "opt": 19.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 44]}
+{"graph": "adjnoun", "query": 65, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 65]}
+{"graph": "adjnoun", "query": 67, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 67]}
+{"graph": "adjnoun", "query": 72, "opt": 17.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 44, 72]}
+{"graph": "adjnoun", "query": 77, "opt": 15.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 77]}
+{"graph": "adjnoun", "query": 80, "opt": 17.0, "community": [2, 17, 18, 51, 21, 26, 27, 31, 34, 50, 54, 104, 43, 12, 80]}
+{"graph": "adjnoun", "query": 82, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 66, 43, 12, 44, 82]}
+{"graph": "adjnoun", "query": 84, "opt": 15.666666666666666, "community": [2, 17, 18, 51, 21, 26, 31, 34, 50, 54, 104, 43, 12, 84]}
+{"graph": "adjnoun", "query": 86, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 44, 86]}
+{"graph": "adjnoun", "query": 103, "opt": 17.0, "community": [2, 9, 17, 51, 21, 24, 25, 26, 31, 50, 104, 43, 12, 59, 48, 103]}
+{"graph": "adjnoun", "query": 29, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 29]}
+{"graph": "adjnoun", "query": 53, "opt": 18.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 66, 43, 12, 44, 53]}
+{"graph": "adjnoun", "query": 20, "opt": 15.0, "community": [1, 2, 9, 17, 18, 19, 51, 21, 24, 25, 26, 50, 104, 43, 12, 20]}
+{"graph": "adjnoun", "query": 94, "opt": 12.666666666666666, "community": [1, 2, 17, 18, 28, 51, 102, 21, 22, 34, 50, 54, 44, 94]}
+{"graph": "adjnoun", "query": 108, "opt": 15.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 24, 25, 26, 31, 50, 104, 43, 12, 108]}
+{"graph": "adjnoun", "query": 47, "opt": 15.0, "community": [2, 9, 17, 51, 21, 23, 24, 25, 26, 50, 104, 43, 12, 59, 48, 47]}
+{"graph": "adjnoun", "query": 49, "opt": 16.0, "community": [2, 9, 14, 17, 51, 24, 25, 26, 31, 36, 104, 43, 59, 68, 49]}
+{"graph": "adjnoun", "query": 30, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 30]}
+{"graph": "adjnoun", "query": 56, "opt": 14.666666666666666, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 50, 104, 43, 12, 56]}
+{"graph": "adjnoun", "query": 96, "opt": 14.0, "community": [1, 2, 17, 18, 51, 102, 21, 27, 34, 50, 54, 66, 43, 12, 44, 96]}
+{"graph": "adjnoun", "query": 33, "opt": 15.666666666666666, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 44, 33]}
+{"graph": "adjnoun", "query": 92, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 43, 12, 44, 92]}
+{"graph": "adjnoun", "query": 58, "opt": 12.666666666666666, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 29, 58]}
+{"graph": "adjnoun", "query": 74, "opt": 12.666666666666666, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 29, 74]}
+{"graph": "adjnoun", "query": 100, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 43, 12, 44, 100]}
+{"graph": "adjnoun", "query": 107, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 107]}
+{"graph": "adjnoun", "query": 57, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 57]}
+{"graph": "adjnoun", "query": 90, "opt": 13.0, "community": [1, 2, 3, 9, 17, 18, 41, 51, 21, 25, 26, 31, 42, 50, 104, 43, 12, 90]}
+{"graph": "adjnoun", "query": 81, "opt": 15.666666666666666, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 104, 43, 12, 44, 81]}
+{"graph": "adjnoun", "query": 99, "opt": 15.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 31, 34, 50, 54, 66, 43, 44, 99]}
+{"graph": "adjnoun", "query": 78, "opt": 16.0, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 78]}
+{"graph": "adjnoun", "query": 101, "opt": 15.0, "community": [1, 2, 17, 18, 51, 102, 21, 34, 50, 54, 66, 43, 12, 44, 101]}
+{"graph": "adjnoun", "query": 64, "opt": 11.0, "community": [2, 17, 18, 51, 21, 27, 34, 50, 54, 43, 63, 44, 64]}
+{"graph": "adjnoun", "query": 109, "opt": 12.0, "community": [2, 17, 18, 51, 21, 26, 27, 31, 34, 50, 54, 104, 43, 12, 79, 109]}
+{"graph": "adjnoun", "query": 110, "opt": 12.0, "community": [2, 17, 18, 51, 21, 26, 27, 31, 50, 54, 104, 43, 12, 79, 110]}
+{"graph": "adjnoun", "query": 95, "opt": 11.666666666666666, "community": [1, 2, 17, 18, 28, 51, 102, 21, 34, 50, 54, 44, 92, 95]}
+{"graph": "football", "query": 0, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 1, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 4, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 9, "opt": 25.0, "community": [9, 23, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 16, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 23, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 33, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 35, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 41, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 65, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 90, "opt": 23.0, "community": [9, 23, 90, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 93, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 104, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 25, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 27, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 37, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 45, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 57, "opt": 23.0, "community": [65, 27, 57, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 89, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 101, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 103, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 105, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 109, "opt": 24.0, "community": [1, 33, 25, 37, 45, 89, 103, 105, 109]}
+{"graph": "football", "query": 2, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 3, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 6, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 13, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 14, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 15, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 47, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 60, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 64, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 72, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 74, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 100, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 106, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 5, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 11, "opt": 25.0, "community": [3, 72, 74, 5, 11, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 26, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 40, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 52, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 58, "opt": 23.0, "community": [58, 73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 81, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 84, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 102, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 28, "opt": 23.0, "community": [28, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51, 50]}
+{"graph": "football", "query": 69, "opt": 24.0, "community": [65, 27, 69, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 108, "opt": 25.0, "community": [9, 23, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 10, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 97, "opt": 24.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 97, 98, 107]}
+{"graph": "football", "query": 98, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 107, "opt": 26.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107]}
+{"graph": "football", "query": 7, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 32, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 39, "opt": 25.666666666666668, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39]}
+{"graph": "football", "query": 55, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 85, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 8, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 21, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 22, "opt": 25.0, "community": [108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 68, "opt": 25.0, "community": [108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 73, "opt": 24.0, "community": [73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 77, "opt": 25.0, "community": [108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 78, "opt": 25.0, "community": [108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 82, "opt": 24.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107, 82]}
+{"graph": "football", "query": 111, "opt": 25.0, "community": [108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 51, "opt": 25.0, "community": [0, 4, 9, 16, 23, 41, 93, 104, 108, 7, 8, 21, 22, 68, 77, 78, 111, 51]}
+{"graph": "football", "query": 24, "opt": 23.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107, 24]}
+{"graph": "football", "query": 50, "opt": 24.666666666666668, "community": [108, 7, 8, 21, 22, 68, 77, 78, 111, 51, 50]}
+{"graph": "football", "query": 12, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 17, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 18, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 34, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 36, "opt": 23.0, "community": [65, 27, 17, 36, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 38, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 43, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 110, "opt": 24.0, "community": [108, 7, 8, 21, 22, 68, 73, 77, 78, 111, 51, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 54, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 71, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 99, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 92, "opt": 24.0, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39, 92]}
+{"graph": "football", "query": 114, "opt": 24.0, "community": [73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 67, "opt": 24.0, "community": [73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 20, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 62, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 87, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 95, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 96, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 113, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 19, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 31, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 42, "opt": 23.666666666666668, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 42, 61]}
+{"graph": "football", "query": 61, "opt": 24.0, "community": [14, 26, 85, 12, 18, 34, 38, 43, 54, 71, 99, 31, 61]}
+{"graph": "football", "query": 29, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 30, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 44, "opt": 22.0, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 44, 79, 94]}
+{"graph": "football", "query": 79, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 94, "opt": 23.666666666666668, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94]}
+{"graph": "football", "query": 70, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 75, "opt": 24.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 75, 76, 56]}
+{"graph": "football", "query": 76, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 46, "opt": 24.0, "community": [73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 66, "opt": 24.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 66, 56]}
+{"graph": "football", "query": 53, "opt": 24.0, "community": [73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 56, "opt": 26.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56]}
+{"graph": "football", "query": 63, "opt": 24.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56, 63]}
+{"graph": "football", "query": 80, "opt": 23.0, "community": [1, 33, 35, 25, 37, 45, 89, 101, 103, 105, 109, 55, 19, 29, 30, 79, 94, 80]}
+{"graph": "football", "query": 91, "opt": 21.0, "community": [2, 6, 13, 15, 47, 60, 64, 100, 106, 32, 39, 92, 91]}
+{"graph": "football", "query": 49, "opt": 24.0, "community": [73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 59, "opt": 24.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56, 59]}
+{"graph": "football", "query": 48, "opt": 23.0, "community": [73, 110, 114, 67, 46, 53, 49, 48, 83, 88]}
+{"graph": "football", "query": 86, "opt": 23.0, "community": [65, 27, 17, 20, 62, 87, 95, 96, 113, 70, 76, 56, 86]}
+{"graph": "football", "query": 112, "opt": 23.0, "community": [3, 72, 74, 5, 40, 52, 81, 84, 102, 10, 98, 107, 112]}
+{"graph": "football", "query": 83, "opt": 24.0, "community": [73, 110, 114, 67, 46, 53, 49, 83, 88]}
+{"graph": "football", "query": 88, "opt": 24.0, "community": [108, 7, 8, 21, 22, 68, 73, 77, 78, 111, 51, 110, 114, 67, 46, 53, 49, 83, 88]}
